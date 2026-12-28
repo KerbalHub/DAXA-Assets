@@ -1,0 +1,13 @@
+DAXA_Red: DB3A3A
+SRBNozzle: 28231C
+DAXA_H3_Base: B0A35F
+DAXA_H3_Accent: AAB68E 9DA884
+DAXA_HII_Base: B38834 + 9B6A2F
+DAXA_HII_Accents: A4AB77 (43% opacity for specific regions)
+
+
+H-IIA/B variants:
+White interstage (HTV-1)
+Different engine mount shape (various H-IIA)
+Short nozzle LE-7A-1 (TF1 to F10)
+Long nozzle LE-7A-2 (F11 to F50)
